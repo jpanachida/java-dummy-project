@@ -1,0 +1,11 @@
+![Capgemini Logo](https://www.capgemini.com/wp-content/themes/capgemini2020/assets/images/logo.svg)
+
+### Make it real.
+
+---
+## General Documentation for ai-generated-documentation package
+The `pom.md` file provides a comprehensive guide to the minimal Maven project configuration used in the **ai-generated-documentation** package. It begins with an overview of the `pom.xml` structure, detailing the project coordinates, Java compiler settings, and test‑only dependencies such as JUnit 5, Mockito, and AssertJ. The document explains the role of the Surefire plugin in executing unit tests during the Maven test phase and clarifies that no packaging or deployment configuration is present, so the default lifecycle will compile sources, run tests, and produce a JAR. It also covers the build tool (Apache Maven 4.0.0), the script/file name, and the language version (Java 17). A detailed table breaks down each section of the POM, highlighting key elements and important logic, such as how Maven resolves dependencies and handles errors. The file lists the exact dependency versions used, provides a step‑by‑step pseudo code of the build process, and offers Gradle equivalents for those who prefer that build system. Finally, a concise summary reiterates that the configuration is straightforward, focusing on compiling Java 17 code, running tests with JUnit 5, Mockito, and AssertJ, and packaging the result into a lightweight JAR. This documentation serves as both a reference for developers setting up the project and a template for translating the Maven setup to other build tools.
+
+## Table of Contents
+- [pom.md](pom.md)
+  - **Description:** This file contains a detailed explanation of a minimal Maven `pom.xml` configuration for a dummy Java project. It covers project coordinates, Java compiler settings, test dependencies (JUnit 5, Mockito, AssertJ), the Surefire plugin for running tests, and the default packaging behavior. The document also provides a pseudo code walkthrough of the build lifecycle, lists dependency versions, and offers Gradle equivalents for those who prefer Gradle over Maven. It serves as a complete reference for setting up, building, testing, and packaging a lightweight Java project.
